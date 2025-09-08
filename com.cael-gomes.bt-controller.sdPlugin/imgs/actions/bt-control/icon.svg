@@ -1,0 +1,15 @@
+<svg width="45.99999999999999" height="45.99999999999999" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stream Deck category icon: BLE (all-white, compliant, 46x46)">
+ <!-- Bluetooth rune (white stroke) scaled and repositioned for 46x46) -->
+
+ <!-- 'BLE' label positioned below logo -->
+ <g>
+  <title>Layer 1</title>
+  <rect width="46" height="46" fill="none" id="svg_1"/>
+  <g stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" id="svg_2">
+   <path d="m16.33333,8l10,8l-10,6l10,8l-10,8l0,-30z" id="svg_3"/>
+   <path d="m9.33333,16l7,5" id="svg_4"/>
+   <path d="m9.33333,30l7,-6" id="svg_5"/>
+  </g>
+  <text font-weight="bold" xml:space="preserve" text-anchor="start" font-family="Inter, system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="25" stroke-width="0" id="svg_6" y="32.08333" x="27.08333" fill="#FFFFFF">+</text>
+ </g>
+</svg>

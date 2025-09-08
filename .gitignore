@@ -21,3 +21,4 @@ coverage/
 # Environment files
 .env
 .env.*
+com.cael-gomes.bt-controller.streamDeckPlugin

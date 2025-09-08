@@ -1,10 +1,10 @@
 {
 	"Name": "Bluetooth LE Controller",
-	"Version": "1.0.0.0",
+	"Version": "1.0.0.1",
 	"Author": "Cael Gomes",
 	"Actions": [
 		{
-			"Name": "BT Control",
+			"Name": "Add BLE Device",
 			"UUID": "com.cael-gomes.bt-controller.control",
 			"Icon": "imgs/actions/bt-control/icon",
 			"Tooltip": "Control any Bluetooth LE device with custom commands",
@@ -15,13 +15,13 @@
 			"States": [
 				{
 					"Image": "imgs/actions/bt-control/key",
-					"TitleAlignment": "middle" 
+					"TitleAlignment": "middle"
 				}
 			]
 		}
 	],
 	"Category": "Bluetooth LE Controller",
-	"CategoryIcon": "imgs/plugin/category-icon",
+	"CategoryIcon": "imgs/plugin/category",
 	"CodePath": "bin/plugin.js",
 	"Description": "A Stream Deck plugin for controlling any Bluetooth LE device with customizable commands.",
 	"Icon": "imgs/plugin/marketplace",
