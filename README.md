@@ -4,7 +4,8 @@ Control Bluetooth Low Energy (BLE) devices from your Elgato Stream Deck. This pl
 
 - Action: BT Control (`com.cael-gomes.bt-controller.control`)
 - Plugin UUID: `com.cael-gomes.bt-controller`
-- Repo: https://github.com/cael-gomes/streamdeck-bt-le-plugin
+- Repo: https://github.com/cael-gomes/streamdeck-ble-plugin
+- Stream Deck Marketplace: https://marketplace.elgato.com/product/bluetooth-le-controller-5300c9d3-b977-448a-a295-f6c7858df696
 
 ## Requirements
 
